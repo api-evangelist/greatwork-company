@@ -64,5 +64,110 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Great Basics (Great Work) is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://greatwork.company/tools
+Great Basics (Great Work) provides a suite of file‑tool applications hosted at greatwork.company. Users can convert audio files, remove backgrounds, join PDFs, generate QR codes, and more, all via a web interface with a credit‑based pay‑per‑file model. The platform lists twelve distinct apps, offers free tools, and supports integrations with services like Zendesk, Google Workspace, and AI agents. Contact is via hello@greatwork.company, and the site includes privacy, terms, and support pages. © 2026 Great Work LLC.
+
+**Areas:** Company · FileTools · WebApps · CreditModel · Integrations
+
+## Great Basics (Great Work) on APIs.io
+
+Everything profiled for Great Basics (Great Work) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/greatwork-company/](https://apis.io/providers/greatwork-company/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Great Work Labs API](https://apis.io/apis/greatwork-company/great-work-labs-api/) — Task-specific models behind one API.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Greatwork Company Webhooks](https://apis.io/asyncapis/greatwork-company/greatwork-company-webhooks/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Great Basics (Great Work) Authentication](https://apis.io/security/greatwork-company/greatwork-company-authentication/)
+- [Great Basics (Great Work) Domain Security](https://apis.io/security/greatwork-company/greatwork-company-domain-security/)
+- [Great Basics (Great Work) Vulnerability Disclosure](https://apis.io/security/greatwork-company/greatwork-company-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Great Basics (Great Work) Plans Pricing](https://apis.io/plans/greatwork-company/greatwork-company-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://greatwork.company/tools)
+- [Documentation](https://greatwork.company/apps/for/file-tools)
+- [Getting started](https://greatwork.company/apps/joinwell)
+- [Pricing](https://greatwork.company/tools)
+- [Support](https://greatwork.company/support)
+- [Terms of service](https://greatwork.company/terms)
+- [Privacy policy](https://greatwork.company/privacy)
+
+## API Evangelist rating
+
+**Kin Score 42.1** — developing · rubric 0.30.0 · scored 2026-12-20
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 39.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 38.1 |
+| Access clarity | 48.5 |
+
+**Agent readiness 42.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/greatwork-company/](https://apis.io/providers/greatwork-company/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Great Basics (Great Work): the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/greatwork-company/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
